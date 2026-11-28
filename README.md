@@ -17,6 +17,8 @@ known to be provable, so that what gets tested is the system and not the mathema
 - Every one of the 29 has been proved. The maintainer holds a proof of each, and all of them,
   with the two cuts and the two closing proofs, were accepted by `lake comparator --paranoid` on
   2026-11-28. Those proofs are not in this repository: the problems are here to be answered.
+  The file that holds them has the SHA-256 `8a97f9c23bc8ed95fea40c5095a8659112fba688cce7c56bbaf0ee9eec3c4357`, published here so that it can later be
+  shown to have existed on this day.
 - The goal has **no dependency**. There is no Mathlib. The proofs that exist use Lean's core
   library, `omega`, `simp` and `grind`, and the three standard axioms.
 - Judging one answer took between 11 and 19 seconds on the maintainer's machine.
