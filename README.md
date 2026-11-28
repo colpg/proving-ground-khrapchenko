@@ -12,6 +12,13 @@ judge.
 This is a known theorem, chosen on purpose. It is the first goal because every problem in it is
 known to be provable, so that what gets tested is the system and not the mathematics.
 
+It has also been formalised in Lean before, and more generally. The library
+[complexitylib-v1](https://github.com/SamuelSchlesinger/complexitylib-v1) by Samuel Schlesinger, on
+Mathlib, proves Khrapchenko's bound for any two sets of inputs, and from it the bound for parity
+and bounds for threshold functions. The maintainer found it on 2026-11-28, after this goal was
+written, and has not built it. This goal's proof was made independently, in plain Lean with no
+dependency, and covers parity only.
+
 ## What is known about these problems
 
 - Every one of the 29 has been proved. The maintainer holds a proof of each, and all of them,
