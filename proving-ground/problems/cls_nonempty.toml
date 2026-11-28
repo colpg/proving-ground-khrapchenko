@@ -1,0 +1,12 @@
+id = "cls_nonempty"
+kind = "prove"
+theorem = "Khrapchenko.cls_nonempty"
+statement = "Khrapchenko.cls_nonempty.Statement"
+level = "solid"
+places = 2
+uses = ["mem_inputs"]
+fidelity = "confirmed"
+note = "cls n p are the inputs of n bits with parity p."
+
+[source]
+in_words = "For n at least 1, each parity class of n bits holds an input."

@@ -1,0 +1,12 @@
+id = "edges_ge"
+kind = "prove"
+theorem = "Khrapchenko.edges_ge"
+statement = "Khrapchenko.edges_ge.Statement"
+level = "solid"
+places = 2
+uses = []
+fidelity = "confirmed"
+note = "edges A B counts pairs with their repetitions: each list is taken as given, and Nodup is a hypothesis only where stated."
+
+[source]
+in_words = "If each input on the left has at least k neighbours on the right, there are at least k pairs for each input on the left."

@@ -1,0 +1,7 @@
+title = "Khrapchenko's bound: a formula for the parity of n bits has at least n squared leaves"
+licence = "Apache-2.0"
+statements = "Khrapchenko.Statements"
+roots = ["bound"]
+permitted_axioms = ["propext", "Quot.sound", "Classical.choice"]
+may_import = ["Khrapchenko"]
+report_to = ""

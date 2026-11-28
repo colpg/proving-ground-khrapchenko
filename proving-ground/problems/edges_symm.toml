@@ -1,0 +1,12 @@
+id = "edges_symm"
+kind = "prove"
+theorem = "Khrapchenko.edges_symm"
+statement = "Khrapchenko.edges_symm.Statement"
+level = "solid"
+places = 2
+uses = ["edges_cons_right", "adj_symm", "adjb_iff"]
+fidelity = "confirmed"
+note = "edges A B counts pairs with their repetitions: each list is taken as given, and Nodup is a hypothesis only where stated."
+
+[source]
+in_words = "The count of adjacent pairs does not depend on which side is which."

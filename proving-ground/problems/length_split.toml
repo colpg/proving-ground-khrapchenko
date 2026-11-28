@@ -1,0 +1,12 @@
+id = "length_split"
+kind = "prove"
+theorem = "Khrapchenko.length_split"
+statement = "Khrapchenko.length_split.Statement"
+level = "warm-up"
+places = 1
+uses = []
+fidelity = "confirmed"
+note = ""
+
+[source]
+in_words = "Splitting a list by a test splits its length."

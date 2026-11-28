@@ -1,0 +1,12 @@
+id = "mem_inputs"
+kind = "prove"
+theorem = "Khrapchenko.mem_inputs"
+statement = "Khrapchenko.mem_inputs.Statement"
+level = "solid"
+places = 2
+uses = []
+fidelity = "confirmed"
+note = ""
+
+[source]
+in_words = "inputs n holds exactly the inputs of n bits."

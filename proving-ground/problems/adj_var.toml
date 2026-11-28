@@ -1,0 +1,12 @@
+id = "adj_var"
+kind = "prove"
+theorem = "Khrapchenko.adj_var"
+statement = "Khrapchenko.adj_var.Statement"
+level = "solid"
+places = 2
+uses = ["get_flip_other"]
+fidelity = "confirmed"
+note = "A variable past the end of an input reads false, so no length condition is needed unless the statement gives one."
+
+[source]
+in_words = "If a variable tells two adjacent inputs apart, they differ at that variable."

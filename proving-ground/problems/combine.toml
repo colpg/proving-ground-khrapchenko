@@ -1,0 +1,12 @@
+id = "combine"
+kind = "prove"
+theorem = "Khrapchenko.combine"
+statement = "Khrapchenko.combine.Statement"
+level = "solid"
+places = 2
+uses = ["four_mul_le"]
+fidelity = "confirmed"
+note = "Natural numbers throughout. This is the Cauchy-Schwarz step of the classical proof with the division cleared."
+
+[source]
+in_words = "The step of the induction: the bound on two parts gives the bound on the whole."

@@ -1,0 +1,12 @@
+id = "four_mul_le"
+kind = "prove"
+theorem = "Khrapchenko.four_mul_le"
+statement = "Khrapchenko.four_mul_le.Statement"
+level = "warm-up"
+places = 1
+uses = []
+fidelity = "confirmed"
+note = "Natural numbers, so there is no subtraction to lean on. The goal has no dependency: no Mathlib."
+
+[source]
+in_words = "Four times a product of two natural numbers is at most the square of their sum."

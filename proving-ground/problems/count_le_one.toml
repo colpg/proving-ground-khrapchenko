@@ -1,0 +1,12 @@
+id = "count_le_one"
+kind = "prove"
+theorem = "Khrapchenko.count_le_one"
+statement = "Khrapchenko.count_le_one.Statement"
+level = "solid"
+places = 2
+uses = []
+fidelity = "confirmed"
+note = ""
+
+[source]
+in_words = "In a list with no repetition, a test that at most one input can pass is passed at most once."

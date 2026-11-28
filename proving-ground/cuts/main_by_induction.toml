@@ -1,0 +1,4 @@
+id = "main_by_induction"
+parent = "main"
+children = ["leaf", "and_step", "or_step"]
+theorem = "Khrapchenko.main_by_induction"

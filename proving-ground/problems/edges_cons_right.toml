@@ -1,0 +1,12 @@
+id = "edges_cons_right"
+kind = "prove"
+theorem = "Khrapchenko.edges_cons_right"
+statement = "Khrapchenko.edges_cons_right.Statement"
+level = "warm-up"
+places = 1
+uses = []
+fidelity = "confirmed"
+note = "edges A B counts pairs with their repetitions: each list is taken as given, and Nodup is a hypothesis only where stated."
+
+[source]
+in_words = "Adding one input on the right adds its neighbours on the left to the count."

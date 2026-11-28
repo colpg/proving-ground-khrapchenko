@@ -1,0 +1,14 @@
+id = "bound"
+kind = "prove"
+theorem = "Khrapchenko.bound"
+statement = "Khrapchenko.bound.Statement"
+level = "hard"
+places = 3
+uses = []
+fidelity = "confirmed"
+note = "The root. It has a cut: the inequality for every formula, applied to the two parity classes of the cube. A variable past the end of an input reads false, so no length condition is needed unless the statement gives one."
+
+[source]
+id = "V. M. Khrapchenko, 1971"
+address = "https://en.wikipedia.org/wiki/Khrapchenko%27s_theorem"
+in_words = "Khrapchenko's bound: a formula over and, or and negated variables that computes the parity of n bits has at least n times n leaves."

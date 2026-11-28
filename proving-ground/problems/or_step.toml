@@ -1,0 +1,12 @@
+id = "or_step"
+kind = "prove"
+theorem = "Khrapchenko.or_step"
+statement = "Khrapchenko.or_step.Statement"
+level = "hard"
+places = 3
+uses = ["edges_symm", "edges_split", "length_split", "combine"]
+fidelity = "confirmed"
+note = "Bound F is the inequality for one formula. The mirror image of and_step, with the split on the right side."
+
+[source]
+in_words = "If two formulas satisfy the inequality, so does their disjunction."

@@ -1,0 +1,12 @@
+id = "get_flip_other"
+kind = "prove"
+theorem = "Khrapchenko.get_flip_other"
+statement = "Khrapchenko.get_flip_other.Statement"
+level = "warm-up"
+places = 1
+uses = []
+fidelity = "confirmed"
+note = "flip i x turns bit i of the input x over; past the end of x it changes nothing. A variable past the end of an input reads false, so no length condition is needed unless the statement gives one."
+
+[source]
+in_words = "Turning bit i over changes nothing that is read at another position."

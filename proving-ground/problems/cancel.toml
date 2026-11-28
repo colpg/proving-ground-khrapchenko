@@ -1,0 +1,12 @@
+id = "cancel"
+kind = "prove"
+theorem = "Khrapchenko.cancel"
+statement = "Khrapchenko.cancel.Statement"
+level = "solid"
+places = 2
+uses = []
+fidelity = "confirmed"
+note = ""
+
+[source]
+in_words = "A common factor that is not zero can be taken out of both sides of an inequality."

@@ -1,0 +1,12 @@
+id = "adj_symm"
+kind = "prove"
+theorem = "Khrapchenko.adj_symm"
+statement = "Khrapchenko.adj_symm.Statement"
+level = "warm-up"
+places = 1
+uses = ["length_flip", "flip_flip"]
+fidelity = "confirmed"
+note = ""
+
+[source]
+in_words = "Adjacency goes both ways."

@@ -1,0 +1,12 @@
+id = "main"
+kind = "prove"
+theorem = "Khrapchenko.main"
+statement = "Khrapchenko.main.Statement"
+level = "hard"
+places = 3
+uses = []
+fidelity = "confirmed"
+note = "It has a cut into the three cases of the induction on the formula."
+
+[source]
+in_words = "Khrapchenko's inequality: for every formula, the square of the number of adjacent pairs is at most the leaves times the two sizes."

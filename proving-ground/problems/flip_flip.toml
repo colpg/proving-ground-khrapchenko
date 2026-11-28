@@ -1,0 +1,12 @@
+id = "flip_flip"
+kind = "prove"
+theorem = "Khrapchenko.flip_flip"
+statement = "Khrapchenko.flip_flip.Statement"
+level = "warm-up"
+places = 1
+uses = []
+fidelity = "confirmed"
+note = "flip i x turns bit i of the input x over; past the end of x it changes nothing."
+
+[source]
+in_words = "Turning the same bit over twice gives the input back."

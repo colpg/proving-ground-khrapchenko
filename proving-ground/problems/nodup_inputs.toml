@@ -1,0 +1,12 @@
+id = "nodup_inputs"
+kind = "prove"
+theorem = "Khrapchenko.nodup_inputs"
+statement = "Khrapchenko.nodup_inputs.Statement"
+level = "solid"
+places = 2
+uses = []
+fidelity = "confirmed"
+note = ""
+
+[source]
+in_words = "inputs n repeats nothing."

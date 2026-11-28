@@ -1,0 +1,12 @@
+id = "cube_edges"
+kind = "prove"
+theorem = "Khrapchenko.cube_edges"
+statement = "Khrapchenko.cube_edges.Statement"
+level = "warm-up"
+places = 1
+uses = ["neighbours", "edges_ge"]
+fidelity = "confirmed"
+note = "cls n p are the inputs of n bits with parity p."
+
+[source]
+in_words = "Between the two parity classes of n bits there are at least n adjacent pairs for each input."

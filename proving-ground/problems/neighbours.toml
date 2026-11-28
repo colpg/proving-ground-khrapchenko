@@ -1,0 +1,12 @@
+id = "neighbours"
+kind = "prove"
+theorem = "Khrapchenko.neighbours"
+statement = "Khrapchenko.neighbours.Statement"
+level = "hard"
+places = 3
+uses = ["flips_nodup", "parity_flip", "length_flip", "mem_inputs", "adjb_iff"]
+fidelity = "confirmed"
+note = "cls n p are the inputs of n bits with parity p."
+
+[source]
+in_words = "An input of n bits has at least n neighbours of the other parity."

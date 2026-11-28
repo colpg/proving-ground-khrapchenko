@@ -1,0 +1,4 @@
+id = "bound_by_cube"
+parent = "bound"
+children = ["main", "cube_edges", "cls_nonempty", "nodup_inputs", "mem_inputs", "edges_symm", "cancel"]
+theorem = "Khrapchenko.bound_by_cube"
