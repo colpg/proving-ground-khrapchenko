@@ -4,4 +4,5 @@ statements = "Khrapchenko.Statements"
 roots = ["bound"]
 permitted_axioms = ["propext", "Quot.sound", "Classical.choice"]
 may_import = ["Khrapchenko"]
+# No new result can come from this goal: it formalises a known theorem. A complete formal proof is a formalisation, and is reported as one.
 report_to = ""
