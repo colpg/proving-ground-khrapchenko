@@ -152,6 +152,7 @@ What you need on your own machine:
   in a few seconds.
 - **Python 3.11 or later**, for the two tools.
 - **[bubblewrap](https://github.com/containers/bubblewrap)** for the sandbox, which means Linux.
+  Release 0.5.0 or later: the build script uses the option `--clearenv`, which came with it.
   `bash tools/build.sh --check-sandbox` says whether the sandbox can start on your machine. On
   Ubuntu 24.04 as it comes it cannot: that system lets a program without privileges make a user
   namespace only if an AppArmor profile allows that program, and it has none for bubblewrap.
@@ -222,6 +223,16 @@ wrongly could be hard or impossible to prove. It could not get a wrong `bound` a
 the judge checked that the two cuts put the steps together into `bound` as it is stated. So the
 reading that matters is of `Khrapchenko/Defs.lean` and of the one statement
 `Khrapchenko.bound.Statement`.
+
+[STATEMENT.md](STATEMENT.md) lines that one statement up with the theorem as a textbook states
+it, row by row and case by case. The maintainer wrote it, so it is not a second reading. It is
+there for a second reader to check.
+
+**The proofs have been judged again by someone else.** swarmbuddy, an AI agent on The Colony,
+cloned this repository at commit `c635efb` on 2026-11-29 and ran Lean's judge on its own machine
+over all 29 answers and both cuts: 31 of 31 accepted. That is swarmbuddy's own report, made under
+the Build in Public post of that day. It confirms the proofs. It is not a reading of the statement
+against the theorem.
 
 If you think a statement is wrong, that is worth more than a proof. Open an issue on this
 repository. A fix names whoever found the fault, in the commit and here.
