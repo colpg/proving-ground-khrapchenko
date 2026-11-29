@@ -5,7 +5,7 @@ statement = "Khrapchenko.adj_var.Statement"
 level = "solid"
 places = 2
 uses = ["get_flip_other"]
-fidelity = "confirmed"
+fidelity = "unreviewed"
 note = "A variable past the end of an input reads false, so no length condition is needed unless the statement gives one."
 
 [source]

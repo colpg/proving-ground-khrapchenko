@@ -5,7 +5,7 @@ statement = "Khrapchenko.neighbours.Statement"
 level = "hard"
 places = 3
 uses = ["flips_nodup", "parity_flip", "length_flip", "mem_inputs", "adjb_iff"]
-fidelity = "confirmed"
+fidelity = "unreviewed"
 note = "cls n p are the inputs of n bits with parity p."
 
 [source]

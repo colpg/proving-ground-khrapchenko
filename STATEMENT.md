@@ -28,10 +28,9 @@ What the section states, in the maintainer's words:
   power of two. The proof takes A and B to be all inputs of each parity: each has 2^(n-1)
   inputs, and each input has n neighbours on the other side.
 
-**A correction.** The manifest of the root, `proving-ground/problems/bound.toml`, names as its
-source an address on Wikipedia. No such page exists; the maintainer wrote the address without
-opening it. The source is the section above. The manifest will be corrected together with the
-fidelity marks.
+**A correction.** Until 2026-11-29 the manifest of the root, `proving-ground/problems/bound.toml`,
+named as its source an address on Wikipedia. No such page exists; the maintainer had written the
+address without opening it. The manifest now names the section above.
 
 ## The statement
 

@@ -5,7 +5,7 @@ statement = "Khrapchenko.flips_nodup.Statement"
 level = "solid"
 places = 2
 uses = ["get_flip_self", "get_flip_other"]
-fidelity = "confirmed"
+fidelity = "unreviewed"
 note = "flip i x turns bit i of the input x over; past the end of x it changes nothing."
 
 [source]

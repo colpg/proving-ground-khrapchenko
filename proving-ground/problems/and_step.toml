@@ -5,7 +5,7 @@ statement = "Khrapchenko.and_step.Statement"
 level = "hard"
 places = 3
 uses = ["edges_split", "length_split", "combine"]
-fidelity = "confirmed"
+fidelity = "unreviewed"
 note = "Bound F is the inequality for one formula. Split the inputs on which the conjunction is false by which side is false."
 
 [source]

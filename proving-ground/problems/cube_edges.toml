@@ -5,7 +5,7 @@ statement = "Khrapchenko.cube_edges.Statement"
 level = "warm-up"
 places = 1
 uses = ["neighbours", "edges_ge"]
-fidelity = "confirmed"
+fidelity = "unreviewed"
 note = "cls n p are the inputs of n bits with parity p."
 
 [source]

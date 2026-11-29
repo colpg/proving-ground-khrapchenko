@@ -5,7 +5,7 @@ statement = "Khrapchenko.cls_nonempty.Statement"
 level = "solid"
 places = 2
 uses = ["mem_inputs"]
-fidelity = "confirmed"
+fidelity = "unreviewed"
 note = "cls n p are the inputs of n bits with parity p."
 
 [source]

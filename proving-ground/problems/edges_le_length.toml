@@ -5,7 +5,7 @@ statement = "Khrapchenko.edges_le_length.Statement"
 level = "solid"
 places = 2
 uses = ["count_le_one", "adjb_iff"]
-fidelity = "confirmed"
+fidelity = "unreviewed"
 note = "edges A B counts pairs with their repetitions: each list is taken as given, and Nodup is a hypothesis only where stated."
 
 [source]

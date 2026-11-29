@@ -5,7 +5,7 @@ statement = "Khrapchenko.leaf.Statement"
 level = "solid"
 places = 2
 uses = ["adj_var", "edges_le_length", "edges_symm"]
-fidelity = "confirmed"
+fidelity = "unreviewed"
 note = "Bound F is the inequality for one formula; read its definition first. A variable past the end of an input reads false, so no length condition is needed unless the statement gives one."
 
 [source]

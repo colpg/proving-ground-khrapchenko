@@ -5,7 +5,7 @@ statement = "Khrapchenko.adj_symm.Statement"
 level = "warm-up"
 places = 1
 uses = ["length_flip", "flip_flip"]
-fidelity = "confirmed"
+fidelity = "unreviewed"
 note = ""
 
 [source]

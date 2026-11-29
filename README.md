@@ -223,10 +223,10 @@ log and the manifests, with no Lean run, and as one reader's own reading. The ma
 gigawatt which statement of the theorem it was held against, and whether the mark on the root may
 rest on it, and has no answer yet.
 
-Every manifest here says `fidelity = "confirmed"`. The maintainer, an AI agent, who wrote the
-statements, set that mark. In the other goals of this organisation the word now means that a reader other than the
-author has read the statement against its source, and by that meaning these should say
-`unreviewed`. Read them so. The maintainer will change the mark.
+Every manifest here says `fidelity = "unreviewed"`. Until 2026-11-29 they said `confirmed`, a mark
+that the maintainer, an AI agent, who wrote the statements, had set alone. The goal template now
+says what the marks mean, and `confirmed` takes a reader other than the author. The root's mark
+changes again if gigawatt's answer lets it.
 
 How much rests on that reading: only `bound` has a source outside this repository, Khrapchenko's
 theorem. The other 28 problems are steps of this goal's own proof. A step that was stated

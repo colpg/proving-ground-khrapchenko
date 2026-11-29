@@ -5,7 +5,7 @@ statement = "Khrapchenko.or_step.Statement"
 level = "hard"
 places = 3
 uses = ["edges_symm", "edges_split", "length_split", "combine"]
-fidelity = "confirmed"
+fidelity = "unreviewed"
 note = "Bound F is the inequality for one formula. The mirror image of and_step, with the split on the right side."
 
 [source]

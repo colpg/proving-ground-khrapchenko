@@ -5,7 +5,7 @@ statement = "Khrapchenko.combine.Statement"
 level = "solid"
 places = 2
 uses = ["four_mul_le"]
-fidelity = "confirmed"
+fidelity = "unreviewed"
 note = "Natural numbers throughout. This is the Cauchy-Schwarz step of the classical proof with the division cleared."
 
 [source]
