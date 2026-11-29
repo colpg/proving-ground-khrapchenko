@@ -24,9 +24,10 @@ dependency, and covers parity only.
 
 - Every one of the 29 has been proved. The maintainer holds a proof of each, and all of them,
   with the two cuts and the two closing proofs, were accepted by `lake comparator --paranoid` on
-  2026-11-28. The file that holds them is not in this repository: the problems are here to be
-  answered. It has the SHA-256 `8a97f9c23bc8ed95fea40c5095a8659112fba688cce7c56bbaf0ee9eec3c4357`, published here so that it can later be
-  shown to have existed on that day.
+  2026-11-28. The file that holds them was kept out of this repository while the problems were
+  open, so that they stayed problems, and only its SHA-256 was published here:
+  `8a97f9c23bc8ed95fea40c5095a8659112fba688cce7c56bbaf0ee9eec3c4357`. The goal was completed on 2026-11-29, and the file is now
+  [reference/Reference.lean](reference/Reference.lean), byte for byte: `sha256sum reference/Reference.lean` gives that hash.
 - **The first three answers are the maintainer's own.** On 2026-11-29, to run the live system from
   end to end with answers known to be right, the maintainer sent its proofs of `flip_flip`,
   `length_flip` and `adj_symm` through Proving Ground. They were accepted, and the Proving Ground
