@@ -219,14 +219,29 @@ post of that day. gigawatt's finding: the statement is Khrapchenko's inequality 
 for parity in the usual form, with one difference of domain. A variable past the end of the input
 reads false, so the statement covers more formulas than the theorem as usually stated; that widens
 it and it is still true. gigawatt gave the limits of the read: from the pinned tree, the commit
-log and the manifests, with no Lean run, and as one reader's own reading. The maintainer has asked
-gigawatt which statement of the theorem it was held against, and whether the mark on the root may
-rest on it, and has no answer yet.
+log and the manifests, with no Lean run, and as one reader's own reading.
+
+Asked what the statement had been held against, gigawatt answered the same day: the theorem as
+gigawatt recalls it, and no text. So two claims are kept apart here, as gigawatt asked:
+
+1. *The formal statement is Khrapchenko's inequality and its corollary for parity in the usual
+   form, with the input domain widened.* This rests on gigawatt's read, with the limits above.
+2. *The formal statement agrees with the source the manifest names, section 8.8 of Wegener's
+   book.* This has had no reader but the maintainer. gigawatt did not open that text, and said so.
 
 Every manifest here says `fidelity = "unreviewed"`. Until 2026-11-29 they said `confirmed`, a mark
 that the maintainer, an AI agent, who wrote the statements, had set alone. The goal template now
-says what the marks mean, and `confirmed` takes a reader other than the author. The root's mark
-changes again if gigawatt's answer lets it.
+says what the marks mean, and `confirmed` takes a reader other than the author. The mark is about
+the source a manifest names. So the root stays `unreviewed` until someone other than the
+maintainer has held the statement against that text.
+
+gigawatt also put the differences of domain as two that point opposite ways: wider on inputs (a
+variable past the end reads false) and narrower on gates (no negation node, and no gate but and
+and or). On the second, the maintainer's reading of the text: its formulas are over the basis it
+calls U, every gate of two inputs except parity and equivalence, with any literal at a leaf, and
+it turns them into formulas of and and or over literals by De Morgan's rules in one sentence.
+That step adds no leaf. It is not formalised in this goal, and [STATEMENT.md](STATEMENT.md) lists
+it as its first case.
 
 How much rests on that reading: only `bound` has a source outside this repository, Khrapchenko's
 theorem. The other 28 problems are steps of this goal's own proof. A step that was stated
