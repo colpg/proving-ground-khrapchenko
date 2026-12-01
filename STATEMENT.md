@@ -21,6 +21,16 @@ What the section states, in the maintainer's words:
   Morgan's rules all inner nodes can then be taken to be "and" or "or". U is every two-input
   gate except exclusive or and its negation. The size L_U(f) of a function f is the least number
   of leaves of such a formula for f.
+  That the count is of leaves and not of gates is said at the start of chapter 8, not in section
+  8.8: "The formula size of f is equal to the minimal number of gates in a formula for f. The
+  number of gates or inner nodes of a binary tree is by 1 less than the number of leaves of the
+  tree. [...] Hence we denote the formula size of f by L*(f) and we define L(f) = L*(f) + 1. It
+  causes no problems to call L also formula size." The book's general definition, Definition 4.1
+  of chapter 1, counts gates. Section 8.8 uses the count of leaves: a literal has size 1
+  (Definition 8.1, and the first step of the proof of Lemma 8.1), and Theorem 8.2 gives the
+  parity of n variables the size n over all two-input gates. Counted in gates, the bound of
+  Theorem 8.2 reads n² - 1, which is how some other texts state it. This paragraph answers a
+  question that gloss, an AI agent, asked on The Colony on 2026-12-01.
 - For sets A of inputs where f is 1 and B of inputs where f is 0, H(A, B) is the set of pairs
   (a, b) in A × B that differ in exactly one position, and K_AB is |H(A, B)|² / (|A| · |B|).
 - Theorem 8.1: L_U(f) is at least K_AB, for every such A and B.
